@@ -1,0 +1,376 @@
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+
+    --background: #f1f5f9;
+    --card: #ffffff;
+
+    --text: #1e293b;
+    --text-light: #64748b;
+
+    --border: #e2e8f0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+
+    transition: background 0.3s, color 0.3s;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    background: var(--primary);
+    color: white;
+    padding: 35px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+}
+
+.profession {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+.theme-button {
+    border: none;
+    background: white;
+    color: var(--primary);
+    padding: 10px 16px;
+    border-radius: 8px;
+
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.theme-button:hover {
+    transform: translateY(-2px);
+}
+
+/* =========================
+   APRESENTAÇÃO
+========================= */
+
+.intro {
+    background: var(--card);
+    margin-top: 30px;
+    padding: 30px;
+    border-radius: 12px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.profile-picture {
+    width: 100px;
+    height: 100px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--primary);
+    color: white;
+
+    border-radius: 50%;
+
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.profile h2 {
+    margin-bottom: 8px;
+}
+
+/* =========================
+   GRID
+========================= */
+
+.grid {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+
+    gap: 25px;
+
+    margin-top: 25px;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.card {
+    background: var(--card);
+
+    padding: 25px;
+    margin-bottom: 25px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+    color: var(--primary);
+
+    margin-bottom: 20px;
+
+    border-bottom: 2px solid var(--border);
+
+    padding-bottom: 8px;
+}
+
+.card p {
+    color: var(--text-light);
+    margin-bottom: 12px;
+}
+
+/* =========================
+   CONTATO
+========================= */
+
+.contact-list {
+    list-style: none;
+}
+
+.contact-list li {
+    margin-bottom: 12px;
+
+    color: var(--text-light);
+
+    word-break: break-word;
+}
+
+/* =========================
+   HABILIDADES
+========================= */
+
+.skill {
+    margin-bottom: 15px;
+}
+
+.skill span {
+    display: block;
+    margin-bottom: 5px;
+
+    font-weight: bold;
+}
+
+.skill-bar {
+    width: 100%;
+    height: 8px;
+
+    background: var(--border);
+
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+.skill-bar div {
+    height: 100%;
+
+    background: var(--primary);
+
+    border-radius: 10px;
+}
+
+/* =========================
+   EXPERIÊNCIA E FORMAÇÃO
+========================= */
+
+.experience,
+.education {
+    display: grid;
+
+    grid-template-columns: 120px 1fr;
+
+    gap: 20px;
+
+    margin-bottom: 30px;
+}
+
+.experience:last-child,
+.education:last-child {
+    margin-bottom: 0;
+}
+
+.date {
+    color: var(--primary);
+
+    font-weight: bold;
+}
+
+.experience h3,
+.education h3 {
+    margin-bottom: 3px;
+}
+
+.experience h4,
+.education h4 {
+    color: var(--text-light);
+
+    margin-bottom: 10px;
+}
+
+.experience ul {
+    padding-left: 20px;
+
+    color: var(--text-light);
+}
+
+/* =========================
+   PROJETOS
+========================= */
+
+.projects {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 15px;
+}
+
+.project {
+    border: 1px solid var(--border);
+
+    padding: 18px;
+
+    border-radius: 8px;
+
+    transition: 0.2s;
+}
+
+.project:hover {
+    transform: translateY(-4px);
+
+    border-color: var(--primary);
+}
+
+.project h3 {
+    margin-bottom: 8px;
+}
+
+.project p {
+    font-size: 0.9rem;
+}
+
+.project span {
+    color: var(--primary);
+
+    font-size: 0.8rem;
+
+    font-weight: bold;
+}
+
+/* =========================
+   RODAPÉ
+========================= */
+
+footer {
+    text-align: center;
+
+    padding: 30px;
+
+    color: var(--text-light);
+}
+
+/* =========================
+   TEMA ESCURO
+========================= */
+
+body.dark {
+    --background: #0f172a;
+    --card: #1e293b;
+
+    --text: #f1f5f9;
+    --text-light: #cbd5e1;
+
+    --border: #334155;
+
+    --primary: #3b82f6;
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 800px) {
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    .header-content {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 20px;
+    }
+
+    .profile {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .header h1 {
+        font-size: 2rem;
+    }
+
+    .experience,
+    .education {
+        grid-template-columns: 1fr;
+
+        gap: 5px;
+    }
+
+    .intro,
+    .card {
+        padding: 20px;
+    }
+}
